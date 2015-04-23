@@ -12,3 +12,5 @@ API | Address | Description
 :--- | :--- | :--- 
 [Videos API](Videos API) | /api/videos| Accepts videos and provides information about encoding process.
 [Files API](Files API) | /api/files/{id} | Provides interface for downloading encoded videos.
+
+# Supported Formats and Limitations
