@@ -1,7 +1,7 @@
 Provides interface for downloading encoded videos.
 
 # GET
-Redirects to file BLOB for playing/downloading.
+Redirects directly to BLOB for playing/downloading.
 
 ### Request
 HTTP | Value
