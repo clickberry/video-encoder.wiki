@@ -1,4 +1,5 @@
 Welcome to the Clickberry Video Encoder wiki!
+
 Clickberry Video Encoder service developed for helping companies to make a process of video content delivering easier. The service supports mp4 and webm video formats and up to 1080p resolution to reach all major web browsers and mobile devices.
 
 * [Public API](#public-api)
