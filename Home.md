@@ -1,7 +1,7 @@
 Welcome to the Clickberry Video Encoder wiki!
 
-* [Frontend APIs]
-* [Supported Formats and Limitations]
+* [Public API](#public-api)
+* [Supported Formats and Limitations](#supported-formats-and-limitations)
 
-# Frontend APIs
+# Public API
 Encoder supports public REST API to accept videos for encoding and supply information about processed videos.
