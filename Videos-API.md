@@ -14,7 +14,7 @@ Body | [Video File Upload](Video File Upload Model)
 ### Response
 HTTP | Value
 :-- | :--
-Status Code | <ul><li>201</li><li>400</li><li>401</li><li>403</li><li>404</li><li>409</li><li>413</li></ul>
+Status Code | <ul><li>201</li><li>400</li></ul>
 Location | Video info URI
 
 # GET
