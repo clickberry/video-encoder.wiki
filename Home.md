@@ -46,8 +46,8 @@ For each value of k in dependence on Height:
 newHeight = Height / k;
 newWidth = newHeight * aspectRatio.
 
-## MediaInfo
-Input video metadata adjusted for encoding and  these parameters pass to the ffmpeg.
+## Media Info
+Input video metadata adjusted for encoding and these parameters passed to the encoding.
 
 ### Video
 #### Video Stream
