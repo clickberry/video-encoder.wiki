@@ -53,7 +53,7 @@ Input video metadata adjusted for encoding and these parameters passed to the en
 #### Video Stream
 If the video strem count not equal 1 then video file is not supported.
 
-####Multiplicity
+#### Multiplicity
 If the width or height is not the multiplicity of value, then it cut.
 
 | Constraint | Value |
@@ -66,7 +66,7 @@ If value out of bounds then video file is not supported.
 | Constraint | Value |
 |------------|-------|
 | MaxWidth   | 32766 |
-| MinWidth   | [Mul](###Multiplicity)   |
+| MinWidth   | [Mul](.#Multiplicity)   |
 
 #### Height
 If value out of bounds then video file is not supported.
@@ -74,7 +74,7 @@ If value out of bounds then video file is not supported.
 |  Constraint |  Value |
 |-------------|--------|
 | MaxHeight   | 32766  |
-| MinHeight   | [Mul](#Multiplicity) |
+| MinHeight   | [Mul](.#Multiplicity) |
 
 #### Video Bitrate
 If video bitrate less or equal **MinVideoBitrate** then video file is not supported.
