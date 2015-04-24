@@ -18,10 +18,7 @@ API | Address | Description
 # Supported Formats and Limitations
 
 ## Description
-This is documentation section for multimedia formats supported by Portal .NET.
-
-## Overview
-Uploaded multimedia files are processed with MediaInfo library.
+This is documentation section for multimedia formats supported by Encoder.
 
 ## Output
 In dependence on input video resolution, will calculated different output resolutions.
