@@ -74,7 +74,7 @@ If value out of bounds then video file is not supported.
 |  Constraint |  Value |
 |-------------|--------|
 | MaxHeight   | 32766  |
-| MinHeight   | [Mul](/#Multiplicity) |
+| MinHeight   | [Mul](#Multiplicity) |
 
 #### Video Bitrate
 If video bitrate less or equal **MinVideoBitrate** then video file is not supported.
