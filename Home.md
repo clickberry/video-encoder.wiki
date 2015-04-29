@@ -5,7 +5,7 @@ Clickberry Video Encoder service developed for helping companies to make a proce
 Can be configured to deliver videos to CDN for best user experience.
 
 # Architecture Overview
-![](../blob/master/wiki/images/Shiva-Encoder.png?raw=true)
+![](blob/master/wiki/images/Shiva-Encoder.png?raw=true)
 
 * [Public API](#public-api)
 * [Supported Formats and Limitations](#supported-formats-and-limitations)
