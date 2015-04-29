@@ -10,6 +10,10 @@ Clickberry Video Encoder was developed for helping companies to make a process o
 # Architecture Overview
 ![](blob/master/wiki/images/Shiva-Encoder.png?raw=true)
 
+Microsoft Azure Clients can install one or many Clickberry Encoder instances from Marketplace into their Azure accounts. The number of installed instances depends of the client needs. More instances means higher productivity of the whole system.
+
+1. After installation client can upload videos to any running instances through HTTP API.
+
 # Public API
 Encoder supports public REST API to accept videos for encoding and provide information about encoding process.
 
