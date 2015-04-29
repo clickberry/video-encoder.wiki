@@ -17,7 +17,8 @@ Microsoft Azure Clients can install one or many Clickberry Encoder instances fro
 3. The client receives links to files on CDN where encoded videos will be placed.
 4. Encoder service from the same Virtual Machine and Encoders from different VMs will concurrently compete for tasks from Service Bus.
 5. After Encoder receives a task from Service Bus, It downloads video for encoding, encodes video with required parameters and uploads to specified path on CDN already known by the client.
-
+6. Since Encoder is a standalone application placed in the VM image, It can be installed on desktop PCs or client's servers to maximize productivity of the system.
+7. Local Encoders should be properly configured to connect to cloud Service Bus and CDN services.
 
 # API
 Encoder supports public REST API to accept videos for encoding and provide information about encoding process.
