@@ -1,4 +1,4 @@
 Name | Type | Description 
 :-- | :-- | :-- 
 ContentType | String | MIME Type.
-Uri | URI | Screenshot URI where encoded file will be placed.
+Uri | URI | File URI where encoded screenshot will be placed.
