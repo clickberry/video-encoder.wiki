@@ -9,26 +9,10 @@ HTTP | Value
 Method | POST
 URL | /api/videos
 Content-Type | multipart/form-data
-Body | [Video File Upload](Video File Upload Model)
+File | Video file for encoding
 
 ### Response
 HTTP | Value
 :-- | :--
 Status Code | <ul><li>201</li><li>400</li></ul>
-Location | Video info URI
-
-# GET
-Gets video encoding info.
-
-### Request
-HTTP | Value
-:-- | :--
-Method | GET
-URL | /api/videos/{id}
-Content-Type | application/x-www-form-urlencoded
-
-### Response
-HTTP | Value
-:-- | :--
-Status Code | <ul><li>200</li><li>404</li></ul>
-Body | [Video Info](Video Info Model)
+Body | [Encoding Model](Encoding Model)
