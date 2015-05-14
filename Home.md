@@ -32,6 +32,8 @@ API | Address | Description
 Encoder uses Service Bus to exchange messages between different parts of the system. When new video uploaded within API new messages created in the Service Bus. One message for each encoding task. Encoders concurrently retrieve messages for encoding with all required metadata. When encoder completes encoding it marks message as completed so it can be removed from the Service Bus queue.
 
 ## Video Encoding Message
+Name | Description 
+:--- | :--- 
 
 
 # Supported Formats and Limitations
