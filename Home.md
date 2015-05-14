@@ -21,7 +21,7 @@ Microsoft Azure Clients can install one or many Clickberry Encoder instances fro
 7. Local Encoders should be properly configured to connect to cloud Service Bus and CDN services.
 
 # API
-Encoder supports public REST API to accept videos for encoding and provide information about encoding process.
+Each VM have a REST API to accept videos for encoding. No matter which particular VM will be chosen to upload video, since each VM is connected to the same Service Bus service and all VMs exchange data within it.
 
 API | Address | Description 
 :--- | :--- | :--- 
