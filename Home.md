@@ -34,6 +34,7 @@ Encoder uses Service Bus to exchange messages between different parts of the sys
 ## Video Encoding Message
 Name | Description | Example
 :--- | :--- | :--- 
+Type | Encoding type. | 1 (video) / 2 (screenshot)
 ContentType | File content type. | video/mp4
 IsVideoCopy | Defines whether video copy required. | 1
 IsAudioCopy | Defines whether audio copy required. | 1
@@ -41,13 +42,13 @@ VideoWidth | Width of the video in pixels. | 1920
 VideoHeight | Height of the video in pixels. | 1080
 MediaContainer | Name of the media container. | mp4
 VideoCodec | Name of the video container. | avc
-VideoBitrate | Video bitrate, kbps | 3000
-FrameRate | Video frame rate | 29.97
-KeyFrameRate| Video key frame rate | 10
-VideoProfile | Video profile | baseline
-VideoRotation | VideoRotation | 
-AudioCodec | Audio codec | mp3
-AudioBitrate | Audio bitrate, kbps | 192
+VideoBitrate | Video bitrate, kbps. | 3000
+FrameRate | Video frame rate. | 29.97
+KeyFrameRate| Video key frame rate. | 10
+VideoProfile | Video profile. | baseline
+VideoRotation | Video rotation. | 
+AudioCodec | Audio codec. | mp3
+AudioBitrate | Audio bitrate, kbps. | 192
 
 
 
