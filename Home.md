@@ -32,8 +32,23 @@ API | Address | Description
 Encoder uses Service Bus to exchange messages between different parts of the system. When new video uploaded within API new messages created in the Service Bus. One message for each encoding task. Encoders concurrently retrieve messages for encoding with all required metadata. When encoder completes encoding it marks message as completed so it can be removed from the Service Bus queue.
 
 ## Video Encoding Message
-Name | Description 
-:--- | :--- 
+Name | Description | Example
+:--- | :--- | :--- 
+ContentType | File content type. | video/mp4
+IsVideoCopy | Defines whether video copy required. | 1
+IsAudioCopy | Defines whether audio copy required. | 1
+VideoWidth | Width of the video in pixels. | 1920
+VideoHeight | Height of the video in pixels. | 1080
+MediaContainer | Name of the media container. | mp4
+VideoCodec | Name of the video container. | avc
+VideoBitrate | Video bitrate, kbps | 3000
+FrameRate | Video frame rate | 29.97
+KeyFrameRate| Video key frame rate | 10
+VideoProfile | Video profile | baseline
+VideoRotation | VideoRotation | 
+AudioCodec | Audio codec | mp3
+AudioBitrate | Audio bitrate, kbps | 192
+
 
 
 # Supported Formats and Limitations
