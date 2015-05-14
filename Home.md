@@ -25,8 +25,7 @@ Encoder supports public REST API to accept videos for encoding and provide infor
 
 API | Address | Description 
 :--- | :--- | :--- 
-[Videos](Videos API) | /api/videos| Accepts videos and provides information about encoding process.
-[Files](Files API) | /api/files/{id} | Provides interface for downloading encoded videos.
+[Videos](Videos API) | /api/videos| Accepts videos for encoding.
 
 # Supported Formats and Limitations
 
