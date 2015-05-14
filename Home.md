@@ -46,7 +46,7 @@ VideoBitrate | Video bitrate, kbps. | 3000
 FrameRate | Video frame rate. | 29.97
 KeyFrameRate| Video key frame rate. | 10
 VideoProfile | Video profile. | baseline
-VideoRotation | Video rotation. | 
+VideoRotation | Video rotation. | 0
 AudioCodec | Audio codec. | mp3
 AudioBitrate | Audio bitrate, kbps. | 192
 
