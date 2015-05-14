@@ -1,4 +1,4 @@
 Name | Type | Description 
 :-- | :-- | :-- 
 ContentType | String | MIME Type.
-Uri | URI | Screenshot URI by [Files API](Files API).
+Uri | URI | Screenshot URI where encoded file will be placed.
