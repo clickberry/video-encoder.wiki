@@ -4,6 +4,7 @@ Clickberry Video Encoder was developed for helping companies to make a process o
 
 * [Architecture Overview](#architecture-overview)
 * [API](#api)
+* [Messaging Format](#messaging-format)
 * [Supported Formats and Limitations](#supported-formats-and-limitations)
 
 
@@ -26,6 +27,9 @@ Each VM have a REST API to accept videos for encoding. No matter which particula
 API | Address | Description 
 :--- | :--- | :--- 
 [Videos](Videos API) | /api/videos| Accepts videos for encoding.
+
+# Messaging Format
+Encoder uses Service Bus to exchange messages between different parts of the system. When new video uploaded within API new messages created in the Service Bus. One message for each encoding task. Encoders concurrently retrieve messages for encoding with all required metadata. When encoder completes encoding it marks message as completed so it can be removed from the Service Bus queue.
 
 # Supported Formats and Limitations
 
