@@ -50,7 +50,15 @@ VideoRotation | Video rotation. |
 AudioCodec | Audio codec. | mp3
 AudioBitrate | Audio bitrate, kbps. | 192
 
-
+## Screenshot Encoding Message
+Name | Description | Example
+:--- | :--- | :--- 
+Type | Encoding type. | 2 (for screenshot encoding).
+ContentType | File content type. | image/jpeg
+ImageFormat | Image format. | jpeg
+TimeOffset | Time offset in seconds. | 22.456
+ImageWidth | Image width. | 1920
+ImageHeight | Image height. | 1080
 
 # Supported Formats and Limitations
 
