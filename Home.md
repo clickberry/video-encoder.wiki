@@ -26,10 +26,13 @@ Each VM have a REST API to accept videos for encoding. No matter which particula
 
 API | Address | Description 
 :--- | :--- | :--- 
-[Videos](Videos API) | /api/videos| Accepts videos for encoding.
+[Videos](Videos API) | /api/videos | Accepts videos for encoding.
 
 # Messaging Format
 Encoder uses Service Bus to exchange messages between different parts of the system. When new video uploaded within API new messages created in the Service Bus. One message for each encoding task. Encoders concurrently retrieve messages for encoding with all required metadata. When encoder completes encoding it marks message as completed so it can be removed from the Service Bus queue.
+
+## Video Encoding Message
+
 
 # Supported Formats and Limitations
 
