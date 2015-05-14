@@ -34,7 +34,7 @@ Encoder uses Service Bus to exchange messages between different parts of the sys
 ## Video Encoding Message
 Name | Description | Example
 :--- | :--- | :--- 
-Type | Encoding type. | <ul><li>1 (video)</li><li>2 (screenshot)</li></ul>
+Type | Encoding type. | 1 (for video encoding).
 ContentType | File content type. | video/mp4
 IsVideoCopy | Defines whether video copy required. | 1
 IsAudioCopy | Defines whether audio copy required. | 1
