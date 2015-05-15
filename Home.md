@@ -35,6 +35,8 @@ Encoder uses Service Bus to exchange messages between different parts of the sys
 Name | Description | Example
 :--- | :--- | :--- 
 Type | Encoding type. | 1 (for video encoding).
+SourceUri | URI | Source video file URI.
+Uri | URI | File URI to place encoded video to.
 ContentType | File content type. | video/mp4
 IsVideoCopy | Defines whether video copy required. | 1
 IsAudioCopy | Defines whether audio copy required. | 1
@@ -54,6 +56,8 @@ AudioBitrate | Audio bitrate, kbps. | 192
 Name | Description | Example
 :--- | :--- | :--- 
 Type | Encoding type. | 2 (for screenshot encoding).
+SourceUri | URI | Source video file URI.
+Uri | URI | File URI to place encoded screenshot to.
 ContentType | File content type. | image/jpeg
 ImageFormat | Image format. | jpeg
 TimeOffset | Time offset in seconds. | 22.456
