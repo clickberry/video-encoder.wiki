@@ -14,5 +14,5 @@ File | Video file for encoding
 ### Response
 HTTP | Value
 :-- | :--
-Status Code | <ul><li>201</li><li>400</li></ul>
+Status Code | <ul><li>201</li><li>400</li><li>415</li></ul>
 Body | [Encoding Model](Encoding Model)
