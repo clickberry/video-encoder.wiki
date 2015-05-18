@@ -48,7 +48,7 @@ VideoBitrate | Video bitrate, kbps. | 3000
 FrameRate | Video frame rate. | 29.97
 KeyFrameRate| Video key frame rate. | 10
 VideoProfile | Video profile. | baseline
-VideoRotation | Video rotation. | 0
+VideoRotation | Video rotation. | 0.0
 AudioCodec | Audio codec. | mp3
 AudioBitrate | Audio bitrate, kbps. | 192
 
@@ -63,6 +63,7 @@ ImageFormat | Image format. | jpeg
 TimeOffset | Time offset in seconds. | 22.456
 ImageWidth | Image width. | 1920
 ImageHeight | Image height. | 1080
+VideoRotation | Video rotation. | 0.0
 
 # Supported Formats and Limitations
 
