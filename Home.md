@@ -26,6 +26,7 @@ Each VM have a REST API to accept videos for encoding. No matter which particula
 
 API | Address | Description 
 :--- | :--- | :--- 
+Home Page | / | Home page with upload form (for manual video uploading) & code samples
 [Videos](Videos API) | /api/videos | Accepts videos for encoding.
 
 # Messaging Format
