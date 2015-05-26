@@ -1,4 +1,4 @@
-Accepts videos for encoding.
+Accepts video for encoding.
 
 # POST
 Uploads video for encoding.
