@@ -3,6 +3,7 @@ Welcome to the Clickberry Video Encoder wiki!
 Clickberry Video Encoder was developed for helping companies to make a process of video content delivering for various devices easier. The service encodes videos for `mp4` and `webm` video formats up to `1080p` resolution to reach all major web browsers and mobile devices.
 
 * [Architecture Overview](#architecture-overview)
+* [Web UI](#web-ui)
 * [API](#api)
 * [Supported Formats](#supported-formats)
 * [Limitations](#limitations)
@@ -20,6 +21,14 @@ Microsoft Azure Clients can install one or many Clickberry Encoder instances fro
 5. After Encoder receives a task from Service Bus, It downloads video for encoding, encodes video with required parameters and uploads to specified path on CDN already known by the client.
 6. Since Encoder is a standalone application placed in the VM image, It can be installed on desktop PCs or client's servers to maximize productivity of the system.
 7. Local Encoders should be properly configured to connect to cloud Service Bus and CDN services.
+
+
+# Web UI
+Each encoder VM has Web-based User Interface for manual video uploading.
+
+![](blob/master/wiki/images/encoder-webui_preview.png?raw=true)
+
+Moreover, below the Upload Form there are code snippets in popular programming languages (Python, Node.js, C#, etc.) for interacting with [Encoder API](#api) programmatically. You can copy and paste code snippet to your application, specifying video file for uploading to bootstrap integration with Clickberry Encoder.
 
 # API
 Each VM have a REST API to accept videos for encoding. No matter which particular VM will be chosen to upload video, since each VM is connected to the same Service Bus service and all VMs exchange data within it.
