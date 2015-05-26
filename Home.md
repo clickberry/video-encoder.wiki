@@ -22,6 +22,8 @@ Microsoft Azure Clients can install one or many Clickberry Encoder instances fro
 6. Since Encoder is a standalone application placed in the VM image, It can be installed on desktop PCs or client's servers to maximize productivity of the system.
 7. Local Encoders should be properly configured to connect to cloud Service Bus and CDN services.
 
+For more information about Clickberry Encoders on PCs please contact us via support@clickberry.com
+
 
 # Web UI
 Each encoder VM has Web-based User Interface for manual video uploading.
