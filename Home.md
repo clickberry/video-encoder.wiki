@@ -35,6 +35,6 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 
 # Limitations
 
-v1.0 limitstions:
+v1.0 limitations:
 * 2GB maximum video file size for uploading (IIS limitation)
 * Recommended Microsoft Azure VM size is A2 (2 cores and 3,5 GB of memory) or bigger.
