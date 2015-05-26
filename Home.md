@@ -56,8 +56,8 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 * 3GPP
 * WebM
 ## Output formats
-MP4/AAC
-WebM/Vorbis
+* MP4/AAC
+* WebM/Vorbis
 # Limitations
 
 v1.0 limitations:
