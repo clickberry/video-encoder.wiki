@@ -4,7 +4,8 @@ Clickberry Video Encoder was developed for helping companies to make a process o
 
 * [Architecture Overview](#architecture-overview)
 * [API](#api)
-* [Supported Formats and Limitations](#supported-formats-and-limitations)
+* [Supported Formats](#supported-formats)
+* [Limitations](#limitations)
 
 
 # Architecture Overview
@@ -30,5 +31,7 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 
 
 
-# Supported Formats and Limitations
+# Supported Formats
+
+# Limitations
 
