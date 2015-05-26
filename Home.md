@@ -55,9 +55,11 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 * FLV
 * 3GPP
 * WebM
+
 ## Output formats
 * MP4/AAC
 * WebM/Vorbis
+
 # Limitations
 
 v1.0 limitations:
