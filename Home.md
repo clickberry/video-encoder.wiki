@@ -28,7 +28,9 @@ Each encoder VM has Web-based User Interface for manual video uploading.
 
 ![](blob/master/wiki/images/encoder-webui_preview.png?raw=true)
 
-Moreover, below the Upload Form there are code snippets in popular programming languages (Python, Node.js, C#, etc.) for interacting with [Encoder API](#api) programmatically. You can copy and paste code snippet to your application, specifying video file for uploading to bootstrap integration with Clickberry Encoder.
+Moreover, below the Upload Form there are code snippets in popular programming languages (Python, Node.js, C#, etc.) for interacting with [Encoder API](#api) programmatically. 
+
+You can copy and paste code snippet to your application to bootstrap integration with Clickberry Encoder.
 
 # API
 Each VM have a REST API to accept videos for encoding. No matter which particular VM will be chosen to upload video, since each VM is connected to the same Service Bus service and all VMs exchange data within it.
