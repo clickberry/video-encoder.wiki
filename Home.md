@@ -45,7 +45,8 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 
 
 # Supported Formats
-## Input formats
+
+Input formats
 * MOV
 * MPEG4
 * MP4
@@ -56,7 +57,7 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 * 3GPP
 * WebM
 
-## Output formats
+Output formats
 * MP4/AAC
 * WebM/Vorbis
 
