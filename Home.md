@@ -1,6 +1,8 @@
-Welcome to the Clickberry Video Encoder wiki!
+Welcome to the Clickberry Encoder wiki!
 
-Clickberry Video Encoder was developed for helping companies to make a process of video content delivering for various devices easier. The service encodes videos for `mp4` and `webm` formats to reach all major web browsers and mobile devices. Encoder supports various source formats, codecs and resolutions including Full HD and Ultra HD.
+Clickberry Encoder was developed for helping companies to make a process of video content delivering for various devices easier. The service encodes videos for `mp4` and `webm` formats to reach all major web browsers and mobile devices. 
+
+Clickberry Encoder supports various source formats, codecs and resolutions including Full HD and Ultra HD.
 
 * [Architecture Overview](#architecture-overview)
 * [Web UI](#web-ui)
