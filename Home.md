@@ -35,3 +35,5 @@ Home Page | / | Home page with upload form (for manual video uploading) & code s
 
 # Limitations
 
+v1.0 limitstions:
+* 2GB maximum video file size for uploading (IIS limitation)
