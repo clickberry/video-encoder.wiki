@@ -14,7 +14,9 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 # Architecture Overview
 ![](blob/master/wiki/images/Shiva-Encoder.png?raw=true)
 
-Microsoft Azure Clients can install one or many Clickberry Encoder instances from Marketplace into their Azure accounts. The number of installed instances depends of the client needs. More instances means higher productivity of the whole system.
+Microsoft Azure Clients can install one or many Clickberry Encoder instances from Marketplace into their Azure accounts. The number of installed instances depends of the client needs. More instances means higher productivity of the whole system. 
+
+The system is designed to be robust and scalable, since it has no SPOF (single point of failure). Multiple VMs provide robust and scalable API which can be load-balanced within HTTP endpoint on Azure Cloud Service and multiple encoding services. If one of VM instances fails other instances will do it's job. Other parts: ServiceBus and Blob services are fault-tolerant and scalable by design, as distributed systems.
 
 1. After installation client can upload videos to any running instance through [HTTP API](#api).
 2. Once video has been uploaded tasks for encoding in different formats and different resolutions will be created and pushed to Service Bus cloud service. Unique HTTP addresses for each future video files will be generated.
