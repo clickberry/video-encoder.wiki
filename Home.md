@@ -33,7 +33,7 @@ For more information about Clickberry Encoders on PCs please contact us via supp
 Each encoder VM has Web-based User Interface for manual video uploading.
 
 ```
-*Note.* To open the Web UI in browser you have to add HTTP endpoint on 80 port for VM.
+**Note.** To open the Web UI in browser you have to add HTTP endpoint on 80 port for VM.
 ```
 
 ![](blob/master/wiki/images/encoder-webui_preview.png?raw=true)
