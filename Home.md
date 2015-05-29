@@ -32,7 +32,9 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
     You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
 
 6. You will be redirected to home page with video upload form and code samples.
+
 7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
+
 8. If you have any questions [contact us](#contacts).
 
 # Web UI
