@@ -33,7 +33,7 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 
 6. You will be redirected to home page with video upload form and code samples.
 7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
-8. If you have any questions, [contact us](#contacts).
+8. If you have any questions [contact us](#contacts).
 
 # Web UI
 Each encoder VM has Web-based User Interface for manual video uploading.
