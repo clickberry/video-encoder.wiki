@@ -62,7 +62,7 @@ You can copy and paste code snippet to your application to bootstrap integration
 
 ![](blob/master/wiki/images/settings.png?raw=true)
 
-You can update encoder settings:
+Here you can view and update encoder settings:
 * *ServiceBus Connection String* (service bus connection for internal communication)
 * *Storage Connection String* (BLOB storage service connection for storing videos)
 
