@@ -14,7 +14,9 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 
 # Installation
 1. Install Clickberry Encoder from Azure Marketplace.
+
 2. Go to Azure Management Portal, select installed VM and go to *Endpoints* tab.
+
 3. Open up the HTTP 80 port for VM so you can connect to Clickberry Encoder using your Browser.
 
     ![](blob/master/wiki/images/http80.png?raw=true)
