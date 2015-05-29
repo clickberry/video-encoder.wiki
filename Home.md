@@ -5,6 +5,7 @@ Clickberry Encoder was developed for helping companies to make a process of vide
 Clickberry Encoder supports various source formats, codecs and resolutions including Full HD and Ultra HD.
 
 * [Architecture Overview](#architecture-overview)
+* [Installation](#installation)
 * [Web UI](#web-ui)
 * [API](#api)
 * [Supported Formats](#supported-formats)
@@ -27,8 +28,19 @@ The system is designed to be robust and scalable, since it has no SPOF (single p
 6. Since Encoder is a standalone application placed in the VM image, It can be installed on desktop PCs or client's servers to maximize productivity of the system.
 7. Local Encoders should be properly configured to connect to cloud Service Bus and CDN services.
 
-For more information about Clickberry Encoders on PCs please contact us via support@clickberry.com
+For more information about Clickberry Encoder on PCs please contact us via support@clickberry.com
 
+# Installation
+1. Install Clickberry Encoder from Azure Marketplace.
+2. Go to Azure Management Portal, select installed VM and go to *Endpoints* tab.
+3. Open up the HTTP 80 port for VM so you can connect to Clickberry Encoder using your Browser.
+4. Open a Browser and go to DNS name specified by corresponding Cloud Service containing VM.
+5. First time you open Clickberry Encoder in browser you will be redirected to Settings page to specify required parameters:
+    * ServiceBus Connection String
+    * Storage Connection String
+You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
+6. You will be redirected to home page with video upload form and code samples.
+7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
 
 # Web UI
 Each encoder VM has Web-based User Interface for manual video uploading.
