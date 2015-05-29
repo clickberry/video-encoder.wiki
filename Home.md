@@ -17,11 +17,11 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 2. Go to Azure Management Portal, select installed VM and go to *Endpoints* tab.
 3. Open up the HTTP 80 port for VM so you can connect to Clickberry Encoder using your Browser.
 
-![](blob/master/wiki/images/http80.png?raw=true)
+    ![](blob/master/wiki/images/http80.png?raw=true)
 
 4. Open a Browser and go to DNS name specified by corresponding Cloud Service containing VM.
 
-![](blob/master/wiki/images/browse.png?raw=true)
+    ![](blob/master/wiki/images/browse.png?raw=true)
 
 5. First time you open Clickberry Encoder in browser you will be redirected to Settings page to specify required parameters:
     * *ServiceBus Connection String* (service bus for internal communication)
