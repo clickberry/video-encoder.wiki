@@ -40,7 +40,7 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 8. If you have any questions [contact us](#contacts).
 
 # Web UI
-Each encoder VM has Web-based User Interface for manual video uploading.
+Each encoder VM has web-based user interface for manual video uploading.
 
 **Note.** To open the Web UI in browser you have to add HTTP endpoint on 80 port for VM.
 
