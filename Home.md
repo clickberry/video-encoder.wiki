@@ -36,10 +36,9 @@ For more information about Clickberry Encoder on PCs please contact us via suppo
 3. Open up the HTTP 80 port for VM so you can connect to Clickberry Encoder using your Browser.
 4. Open a Browser and go to DNS name specified by corresponding Cloud Service containing VM.
 5. First time you open Clickberry Encoder in browser you will be redirected to Settings page to specify required parameters:
-    * ServiceBus Connection String (service bus for internal communication)
-    * Storage Connection String (BLOB storage service connection string to store videos)
-
-You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
+    * *ServiceBus Connection String* (service bus for internal communication)
+    * *Storage Connection String* (BLOB storage service connection string to store videos)
+    You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
 6. You will be redirected to home page with video upload form and code samples.
 7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
 
