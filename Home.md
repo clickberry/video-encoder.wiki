@@ -27,9 +27,9 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
     * *ServiceBus Connection String* (service bus for internal communication)
     * *Storage Connection String* (BLOB storage service connection string to store videos)
     
-    You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
+    ![](blob/master/wiki/images/settings.png?raw=true)
 
-![](blob/master/wiki/images/settings.png?raw=true)
+    You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
 
 6. You will be redirected to home page with video upload form and code samples.
 7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
