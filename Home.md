@@ -40,9 +40,17 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 8. If you have any questions [contact us](#contacts).
 
 # Web UI
-Each encoder VM has web-based user interface for manual video uploading.
+Each encoder VM has web-based user interface.
 
 **Note.** To open the Web UI in browser you have to add HTTP endpoint on 80 port for VM.
+
+Name | Address | Description 
+:--- | :--- | :--- 
+[Home Page](#home-page) | / | Home page with upload form (for manual video uploading) & code samples
+[Settings Page](#settings-page) | /settings | Encoder Settings
+
+## Home Page
+Page for manual video uploading.
 
 ![](blob/master/wiki/images/encoder-webui_preview.png?raw=true)
 
@@ -50,13 +58,16 @@ Moreover, below the Upload Form there are code snippets in popular programming l
 
 You can copy and paste code snippet to your application to bootstrap integration with Clickberry Encoder.
 
+## Settings Page
+
+![](blob/master/wiki/images/settings.png?raw=true)
+
+
 # API
 Each VM have a REST API to accept videos for encoding. No matter which particular VM will be chosen to upload video, since each VM is connected to the same Service Bus service and all VMs exchange data within it.
 
 API | Address | Description 
 :--- | :--- | :--- 
-Home Page | / | Home page with upload form (for manual video uploading) & code samples
-Settings Page | /settings | Encoder Settings
 [Videos](Videos API) | /api/videos | Accepts videos for encoding.
 
 # Architecture Overview
