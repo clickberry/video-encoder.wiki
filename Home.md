@@ -54,7 +54,7 @@ Page for manual video uploading.
 
 ![](blob/master/wiki/images/encoder-webui_preview.png?raw=true)
 
-Moreover, below the Upload Form there are code snippets in popular programming languages (Python, Node.js, C#, etc.) for interacting with [Encoder API](#api) programmatically. 
+Moreover, below the upload form there are code snippets in popular programming languages (Python, Node.js, C#, etc.) for interacting with [Encoder API](#api) programmatically. 
 
 You can copy and paste code snippet to your application to bootstrap integration with Clickberry Encoder.
 
@@ -62,6 +62,9 @@ You can copy and paste code snippet to your application to bootstrap integration
 
 ![](blob/master/wiki/images/settings.png?raw=true)
 
+You can update encoder settings:
+* *ServiceBus Connection String* (service bus connection for internal communication)
+* *Storage Connection String* (BLOB storage service connection for storing videos)
 
 # API
 Each VM have a REST API to accept videos for encoding. No matter which particular VM will be chosen to upload video, since each VM is connected to the same Service Bus service and all VMs exchange data within it.
