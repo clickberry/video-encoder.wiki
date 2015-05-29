@@ -24,8 +24,8 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
     ![](blob/master/wiki/images/browse.png?raw=true)
 
 5. First time you open Clickberry Encoder in browser you will be redirected to Settings page to specify required parameters:
-    * *ServiceBus Connection String* (service bus for internal communication)
-    * *Storage Connection String* (BLOB storage service connection string to store videos)
+    * *ServiceBus Connection String* (service bus connection for internal communication)
+    * *Storage Connection String* (BLOB storage service connection for storing videos)
     
     ![](blob/master/wiki/images/settings.png?raw=true)
 
