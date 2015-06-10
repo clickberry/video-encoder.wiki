@@ -19,3 +19,19 @@ Unless otherwise specified in the Order Form, the data from the Services will be
 Clickberry does not use a user’s email address or other personal information to send commercial or marketing messages without the user’s consent. Clickberry may use an email address without further consent for non-marketing or administrative purposes (such as notifying a user of major Clickberry changes or for customer service purposes).
 
 # Information sharing
+
+Clickberry only shares personal information with other companies or individuals outside of Clickberry in the following limited circumstances:
+
+1. Clickberry has a user’s consent. Clickberry requires opt-in consent for the sharing of any sensitive personal information;
+
+2. Clickberry provides, with a user’s informed consent, such information to Clickberry’s subsidiaries, affiliated companies or other trusted businesses or persons for the purpose of processing personal information on Clickberry’s behalf. Clickberry requires that these parties agree to process such information based on Clickberry’s instructions and in compliance with this Privacy Policy and any other appropriate confidentiality and security measures;
+
+3. A law enforcement agency duly investigating a complaint of unlawful activity provided the law enforcement agency provides notice of their right to collect the requested information under applicable privacy laws including the Freedom of Information and Protection of Privacy Act (FIPPA);
+
+4. A law enforcement agency if Clickberry believes that the Client has knowingly and fraudulently supplied Clickberry with false or misleading information that may harm the interests of Clickberry;
+
+5. A law enforcement agency if Clickberry has reason to believe that the Client is involved in unlawful activities; or
+
+6. A public authority or agent of a public authority if, in Clickberry’s reasonable judgment, it appears that there is imminent danger to life or property, which could be avoided or minimized by disclosure of the information.
+
+If Clickberry becomes involved in a merger, acquisition, or any form of sale of some or all of its assets, Clickberry will ensure the confidentiality of any personal information involved in such transactions and provide notice and obtain Client’s consent before personal information is transferred and becomes subject to a different privacy policy.
