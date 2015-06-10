@@ -2,7 +2,7 @@ This Privacy Policy applies to all of the products, services and websites offere
 
 # Information collected and how it is used
     
-## Clickberry may collect the following types of information:
+Clickberry may collect the following types of information:
         
 1. **Information Client provides** – When a user signs up for Clickberry, it may ask for registration            information. Any personal information about a user requested by Clickberry in connection with establishing /supporting Clickberry Products will be held in confidence by Clickberry and will not be shared with others unless the appropriate permission from the user are obtained. 
 
