@@ -48,3 +48,32 @@ YOUR USE OF THE SERVICES AND PRODUCT PROVIDED BY CLICKBERRY IS AT YOUR SOLE RISK
 
 Regardless of the form of action (whether in contract, tort, breach of warranty or otherwise), and except as otherwise expressly provided herein, IN NO EVENT WILL THE CLICKBERRY PARTIES (AS DEFINED IN THE COPYRIGHT INFRINGEMENT SECTION ABOVE) BE LIABLE TO YOU FOR ANY DAMAGES WHATSOEVER WITH RESPECT TO YOUR USE OF THE SERVICES, INCLUDING WITHOUT LIMITATION ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, EXEMPLARY OR SPECIAL DAMAGES EVEN IF ADVISED OF THE POSSIBILITY OF THE SAME. TO THE EXTENT THAT IN A PARTICULAR CIRCUMSTANCE ANY DISCLAIMER OR LIMITATION ON DAMAGES OR LIABILITY SET FORTH HEREIN IS PROHIBITED BY APPLICABLE LAW, THEN, INSTEAD OF THE PROVISIONS HEREOF IN SUCH PARTICULAR CIRCUMSTANCE, THE CLICKBERRY PARTIES WILL BE ENTITLED TO THE MAXIMUM DISCLAIMERS AND/OR LIMITATIONS ON DAMAGES AND LIABILITY AVAILABLE AT LAW OR IN EQUITY BY SUCH APPLICABLE LAW IN SUCH PARTICULAR CIRCUMSTANCE, AND IN NO EVENT WILL THE DAMAGES OR LIABILITY EXCEED $500.
 
+# General Terms and Conditions
+
+## Indemnity
+
+You agree to indemnify and hold each Clickberry Party harmless from any claim or demand, and any damages, costs, or expenses arising in connection with such claim or demand, including reasonable attorneys’ fees and costs, made by any other party due to or arising out of your breach of this Agreement or the documents it incorporates by reference, or your violation of any law or the rights of another party.
+
+## Legal Compliance
+
+You agree to comply with all applicable domestic and international laws, statutes, ordinances and regulations regarding your use of the Services.
+
+## Governing Law
+
+This Agreement and its validity, construction and performance will be governed in all respects by the international laws.
+
+## Changes and Cancellation
+
+Clickberry may at any time, without notice or liability, change or eliminate the Services or the content contained therein, or restrict use of any portion of the Services, including limiting the time of its availability, the amount of use permitted, or the persons who are permitted to use it. Clickberry may at any time, in its sole discretion, cancel or suspend the Services for any reason, including without limitation the existence of viruses, bugs, or other causes beyond its control that corrupt the administration, security or proper function of the Services.
+
+## Reservation of Rights
+
+Clickberry reserves the right to refuse access to the Services for any reason.
+
+## Amendment
+
+Clickberry may modify and/or amend this Agreement at any time by posting the modified and/or amended terms on the Services, which will become effective immediately when posted. By continuing to use the Services/Products after Clickberry posts any amendment, you agree to be bound by the amendment. This agreement may not be amended other than by an authorized officer of Clickberry.
+
+## General
+
+This Agreement contains the entire understanding of the parties relating its subject matter and supersedes any prior written or oral agreement or understandings between the parties with respect to its subject matter. The provisions of this Agreement are to be interpreted in a reasonable manner to effect the purpose of the parties, and this agreement is not to be interpreted or construed against Clickberry because it participated in the drafting of this Agreement. The invalidity or unenforceability of any provision of this Agreement will not affect the validity or enforceability of any other provision. Clickberry may assign or transfer this Agreement, in whole or in part, to any party without notice. All terms and conditions of this Agreement which by their nature are meant to survive the termination of this Agreement will survive termination, including but not limited to the DISCLAIMER OF WARRANTIES, and LIMITATION OF LIABILITY sections. BY UPLOADING OR OTHERWISE PROVIDING YOUR CONTENT TO CLICKBERRY’S SERVICE, YOU ARE ACKNOWLEDGING THAT YOU HAVE READ THIS AGREEMENT CAREFULLY, THAT YOU HAD THE OPPORTUNITY TO HAVE THIS AGREEMENT REVIEWED BY LEGAL COUNSEL AND THAT YOU ARE AT LEAST 18 YEARS OLD, AND YOU ARE AGREEING TO BE BOUND BY THE TERMS OF THIS AGREEMENT, OR THAT YOU ARE THE PARENT OR LEGAL GUARDIAN OF A MINOR AT LEAST 13 YEARS OF AGE, AND APPROVE OF AND HAVE THE LEGAL AUTHORITY TO EXECUTE THIS AGREEMENT.
