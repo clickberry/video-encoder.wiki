@@ -10,6 +10,7 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 * [Architecture Overview](#architecture-overview)
 * [Supported Formats](#supported-formats)
 * [Limitations](#limitations)
+* [Terms of Use](#terms-of-use)
 * [Privacy Policy](#privacy-policy)
 * [Contacts](#contacts)
 
@@ -115,9 +116,13 @@ v1.0 limitations:
 * Recommended Microsoft Azure VM size is A1 (1 core and 1,7 GB of memory) or bigger.
 * Single video stream.
 
+# Terms of Use
+
+Read about Terms of Use [here](Terms-of-Use).
+
 # Privacy Policy
 
-Read about our privacy policy [here](Privacy-Policy)
+Read about our Privacy Policy [here](Privacy-Policy).
 
 
 # Contacts
