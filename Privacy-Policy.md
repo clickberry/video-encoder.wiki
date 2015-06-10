@@ -35,3 +35,23 @@ Clickberry only shares personal information with other companies or individuals 
 6. A public authority or agent of a public authority if, in Clickberry’s reasonable judgment, it appears that there is imminent danger to life or property, which could be avoided or minimized by disclosure of the information.
 
 If Clickberry becomes involved in a merger, acquisition, or any form of sale of some or all of its assets, Clickberry will ensure the confidentiality of any personal information involved in such transactions and provide notice and obtain Client’s consent before personal information is transferred and becomes subject to a different privacy policy.
+
+# Information security
+
+Clickberry takes appropriate security measures to protect against unauthorized access to or unauthorized alteration, disclosure or destruction of data. These include internal reviews of Clickberry’s data collection, storage and processing practices and security measures, including appropriate encryption and physical security measures to guard against unauthorized access to systems where Clickberry stores personal data.
+
+Clickberry restricts access to personal information to Clickberry employees, contractors and agents who need to know that information in order to process it on Clickberry’s behalf. These individuals are bound by confidentiality obligations and may be subject to discipline, including termination and criminal prosecution, if they fail to meet these obligations.
+
+# Accessing and updating personal information
+
+When a user uses Clickberry Services, Clickberry makes good faith efforts to provide a user with access to their personal information and either to correct this data if it is inaccurate or to delete such data at a user’s request if it is not otherwise required to be retained by law or for legitimate business purposes.
+
+# Enforcement
+
+Clickberry regularly reviews its compliance with this Privacy Policy. When Clickberry receives formal written complaints, it is Clickberry’s policy to contact the complaining user regarding his or her concerns. Clickberry will cooperate with the appropriate regulatory authorities, including local data protection authorities, to resolve any complaints regarding the transfer of personal data that cannot be resolved between Clickberry and an individual user.
+
+# Changes to this Privacy Policy
+
+Please note that this Privacy Policy may change from time to time.
+
+Clickberry will post any Privacy Policy changes on Clickberry’s website and, if the changes are significant, Clickberry will provide a more prominent notice.
