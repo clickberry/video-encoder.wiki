@@ -94,7 +94,7 @@ For more information about Clickberry Encoder on PCs please contact us via suppo
 
 # Supported Formats
 
-Input formats
+### Input formats
 * MOV
 * MPEG4
 * MP4
@@ -105,11 +105,11 @@ Input formats
 * 3GPP
 * WebM
 
-Output formats
+### Output formats
 * MP4/AAC
 * WebM/Vorbis
 
-Output resolutions
+### Output resolutions
 In dependence on input video resolution, will calculated different output resolutions.
 Coefficient values:
 
@@ -117,7 +117,6 @@ Coefficient values:
 |--------|-------|
 | 1080   | 3     |
 | 720    | 2     |
-| 480    | 1.334 |
 | 360    | 1     |
 
 Parameters description:
