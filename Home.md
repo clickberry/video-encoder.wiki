@@ -109,6 +109,32 @@ Output formats
 * MP4/AAC
 * WebM/Vorbis
 
+Output resolutions
+In dependence on input video resolution, will calculated different output resolutions.
+Coefficient values:
+
+| Height | k     |
+|--------|-------|
+| 1080   | 3     |
+| 720    | 2     |
+| 480    | 1.334 |
+| 360    | 1     |
+
+Parameters description:
+
+| Parameter | Description                                           |
+|-----------|-------------------------------------------------------|
+| Width     | Width of the video frame input video file             |
+| Height    | Height of the video frame input video file            |
+| newWidth  | Width which will be added to output resolutions list  |
+| newHeight | Height which will be added to output resolutions list |
+
+AspectRatio = Width / Height.
+If Height > 1080 then newHeight = Height and newWidth  = Width
+For each value of k in dependence on Height:
+newHeight = Height / k;
+newWidth = newHeight * aspectRatio.
+
 # Limitations
 
 v1.0 limitations:
