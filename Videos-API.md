@@ -9,7 +9,7 @@ HTTP | Value
 Method | POST
 URL | /api/videos
 Content-Type | multipart/form-data
-File | Video file for encoding
+Body | [Encode Video Model](Encode Video Model)
 
 ### Response
 HTTP | Value
