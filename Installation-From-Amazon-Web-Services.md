@@ -53,4 +53,16 @@
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.31 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.31 PM.png?raw=true)
 
-11. 
+11. Tag instance.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.39 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.39 PM.png?raw=true)
+
+12. Configure security group and open HTTP 80 port.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.39.24 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.39.24 PM.png?raw=true)
+
+    Click *Review and Launch*.
+
+13. Check all parameters and click *Launch* button.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.13 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.13 PM.png?raw=true)
