@@ -6,6 +6,6 @@
 
 2. On the next page select *Manual Launch*. It allows us to specify IAM role to access required AWS resources.
 
-    ![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.35.50 PM.png?raw=true)
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.35.50 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.35.50 PM.png?raw=true)
 
     Select pricing options and select the required AWS region, then click *Launch with EC2 Console* button for corresponding region.
