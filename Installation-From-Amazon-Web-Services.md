@@ -78,3 +78,27 @@
 16. You can see instances in the EC2 console.
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.02 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.02 PM.png?raw=true)
+
+17. We need to create storage for our videos. Go to S3 console to create new S3 bucket.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.26 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.26 PM.png?raw=true)
+
+18. Create new bucket.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.45.34 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.45.34 PM.png?raw=true)
+    
+19. We also need to handle concurrent queue of video encoding tasks. Go to SQS console to create new queue.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.45.54 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.45.54 PM.png?raw=true)
+    
+20. Give the name to the queue and click *Create Queue* button.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.46.01 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.46.01 PM.png?raw=true)
+
+21. Go back to EC2 console to check whether all instances are ready.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.09.53 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.09.53 PM.png?raw=true)
+
+22. Select one instance and open it in new browser tab using it's public IP.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.01 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.01 PM.png?raw=true)
