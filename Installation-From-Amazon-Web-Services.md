@@ -19,5 +19,24 @@
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.55 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.55 PM.png?raw=true)
 
     * Select number of instances. For high performance you can create cluster. 
-    * Specify IAM role to access required AWS resources (we will create new one in the next step).
+    * Specify IAM role to access required AWS resources or click *Create new IAM role* (we will create new one in the next step).
  
+5. Specify IAM role name.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.08 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.08 PM.png?raw=true)
+
+6. Select *Amazon EC2* role type by clicking corresponding *Select* button.
+    
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.13 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.13 PM.png?raw=true)
+
+7. Attach two required policies.
+
+    One to access SQS service
+    
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.22 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.22 PM.png?raw=true)
+
+    One to access S3 service
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.32 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.32 PM.png?raw=true)
+    
+8. 
