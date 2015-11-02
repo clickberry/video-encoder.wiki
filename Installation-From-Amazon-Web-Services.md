@@ -9,3 +9,8 @@
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.35.50 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.35.50 PM.png?raw=true)
 
     Select pricing options and select the required AWS region, then click *Launch with EC2 Console* button for corresponding region.
+
+3. Select required instance size (m4.large is the smallest one with the good network performance).
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.23 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.23 PM.png?raw=true)
+    
