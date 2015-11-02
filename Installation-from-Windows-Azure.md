@@ -22,6 +22,6 @@
 
 6. You will be redirected to home page with video upload form and code samples.
 
-7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
+7. You can start using Clickberry Encoder through [Web UI](#../wiki/web-ui) or [API](#../wiki/api).
 
-8. If you have any questions [contact us](../#contacts).
+8. If you have any questions [contact us](../wiki/#contacts).
