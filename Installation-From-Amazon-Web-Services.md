@@ -102,3 +102,31 @@
 22. Select one instance and open it in new browser tab using it's public IP.
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.01 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.01 PM.png?raw=true)
+
+23. After a few seconds you should see *Settings* page.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.46 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.10.46 PM.png?raw=true)
+
+    Specify SQS name and S3 bucket name and click *Save* button. Do it for all installed instances to work together in **cluster mode**.
+
+24. You will be redirected to the home page.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.12.12 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.12.12 PM.png?raw=true)
+    
+    It is an example page for testing video encoding. You can manually select the video file, adjust parameters and click *Upload button*.
+
+27. The video uploading started.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.12.29 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.12.29 PM.png?raw=true)
+
+28. As soon as video is uploaded and video/audio parameters are verified, URLs for encoded videos will be generated and shown below the form.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.14.23 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.14.23 PM.png?raw=true)
+
+    The encoding process is started on all the installed instances. You can use this links to get the encoded videos as soon as they are encoded and uploaded to the S3 bucket.
+
+29. The Video Encoder has a HTTP REST API for using from applications. You can find code examples below the form.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.31.25 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 5.31.25 PM.png?raw=true)
+
+30. 
