@@ -63,6 +63,18 @@
 
     Click *Review and Launch*.
 
-13. Check all parameters and click *Launch* button.
+13. Review all parameters and click *Launch* button.
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.13 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.13 PM.png?raw=true)
+
+14. Select existing key pair or create new one.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.26 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.26 PM.png?raw=true)
+
+15. Your instances are scheduled for launching.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.57 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.41.57 PM.png?raw=true)
+
+16. You can see instances in the EC2 console.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.02 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.44.02 PM.png?raw=true)
