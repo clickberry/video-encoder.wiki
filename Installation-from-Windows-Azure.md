@@ -6,7 +6,7 @@
 
 3. Open up the HTTP 80 port for VM so you can connect to Clickberry Encoder using your Browser.
 
-    ![](blob/master/wiki/images/http80.png?raw=true)
+    ![](../blob/master/wiki/images/http80.png?raw=true)
 
 4. Open a Browser and go to DNS name specified by corresponding Cloud Service containing VM.
 
