@@ -29,7 +29,7 @@
     
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.13 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.13 PM.png?raw=true)
 
-7. Attach two required policies.
+7. Attach two required policies:
 
     One to access SQS service
     
@@ -39,4 +39,18 @@
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.32 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.32 PM.png?raw=true)
     
-8. 
+8. Review new role details and click *Create* button
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.36 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.37.36 PM.png?raw=true)
+
+9. Go back to the instance details wizard and click refresh icon next to IAM role. 
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.09 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.09 PM.png?raw=true)
+
+    Then select the newly created role and click *Add Storage* button.
+
+10. Select storage type and size. By default 100GB cheap magnetic storage is used.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.31 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.38.31 PM.png?raw=true)
+
+11. 
