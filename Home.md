@@ -16,8 +16,8 @@ Clickberry Encoder supports various source formats, codecs and resolutions inclu
 
 # Installation
 
-* [Install from Windows Azure](install-from-windows-azure)
-* [Install from Amazon Web Services](install-from-amazon-web-services)
+* [Installation from Windows Azure](install-from-windows-azure)
+* [Installation from Amazon Web Services](install-from-amazon-web-services)
 
 # Web UI
 Each encoder VM has web-based user interface.
