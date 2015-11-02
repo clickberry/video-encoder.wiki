@@ -10,13 +10,13 @@
 
 4. Open a Browser and go to DNS name specified by corresponding Cloud Service containing VM.
 
-    ![](blob/master/wiki/images/browse.png?raw=true)
+    ![](../blob/master/wiki/images/browse.png?raw=true)
 
 5. First time you open Clickberry Encoder in browser you will be redirected to Settings page to specify required parameters:
     * *ServiceBus Connection String* (service bus connection for internal communication)
     * *Storage Connection String* (BLOB storage service connection for storing videos)
     
-    ![](blob/master/wiki/images/settings.png?raw=true)
+    ![](../blob/master/wiki/images/settings.png?raw=true)
 
     You can find connection strings in corresponding services in your Azure Management Portal. Set your connection strings and click *Save*.
 
@@ -24,4 +24,4 @@
 
 7. You can start using Clickberry Encoder through [Web UI](#web-ui) or [API](#api).
 
-8. If you have any questions [contact us](#contacts).
+8. If you have any questions [contact us](../#contacts).
