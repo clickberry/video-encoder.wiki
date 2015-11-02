@@ -14,3 +14,10 @@
 
     [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.23 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.23 PM.png?raw=true)
     
+4. Configure instance details.
+
+    [![](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.55 PM.png?raw=true)](../blob/master/wiki/images/aws/Screen Shot 2015-11-02 at 4.36.55 PM.png?raw=true)
+
+    * Select number of instances. For high performance you can create cluster. 
+    * Specify IAM role to access required AWS resources (we will create new one in the next step).
+ 
