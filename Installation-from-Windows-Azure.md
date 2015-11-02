@@ -1,4 +1,3 @@
-#Installation from Windows Azure
 
 1. Install Clickberry Encoder from Azure Marketplace.
 
